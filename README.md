@@ -1,13 +1,25 @@
-# Pextour
+# Pex Tour
 
-Projeto desenvolvido pela Bacuri Digital.
+Página de apresentação de passeios, excursões e turismo na Bahia.
 
-Site: https://pextour.bacuridigital.com
+**Desenvolvimento:** Bacuri Digital — Iuri Abreu Garcia.
 
-## Importacao
+**Endereço cadastrado:** [https://pextour.bacuridigital.com](https://pextour.bacuridigital.com)
 
-Codigo-fonte selecionado da aplicacao web.
+## Tecnologias
 
-Imagens, dados privados, credenciais reais e componentes adicionais nao acompanham esta importacao inicial.
+PHP, HTML, CSS e JavaScript.
 
-A instalacao completa ainda requer revisao.
+## Estrutura publicada
+
+- `index.php` — página de apresentação, programação de passeios e contato.
+
+## Escopo e execução
+
+Importação parcial do código selecionado. Não inclui necessariamente todos os recursos gráficos, dependências ou componentes usados em produção. Credenciais reais, informações de clientes e dados privados devem permanecer fora do Git.
+
+Para avaliar o projeto localmente, utilize um servidor compatível com a tecnologia indicada. Revise os recursos ausentes e as configurações antes de qualquer implantação. A execução integral e a equivalência com o site em produção não foram validadas.
+
+## Portfólio
+
+[Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
